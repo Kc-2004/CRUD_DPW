@@ -15,6 +15,8 @@
         </div>
         <asp:Button ID="out" runat="server" Text="Cerrar Sesión" OnClick="out_Click" />
        
+        <asp:Button ID="BtnHabitaciones" runat="server" OnClick="btnHabitaciones" Text="Habitaciones" Width="87px" />
+       
     </form>
 </body>
 </html>

@@ -15,7 +15,7 @@ namespace CapaDatos
 
             using (SqlConnection cn = Conexion.obtenerConexion())
             {
-                string sql = "SELECT COUNT(*) FROM Usuario WHERE Usuario=@u AND Clave=@c";
+                string sql = "SELECT COUNT(*) FROM usuarios WHERE usuario=@u AND clave=@c";
                 SqlCommand cmd = new SqlCommand(sql, cn);
 
                 cmd.Parameters.AddWithValue("@u", usuario);
