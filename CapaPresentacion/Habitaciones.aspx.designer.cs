@@ -24,12 +24,17 @@ namespace CapaPresentacion
         protected global::System.Web.UI.HtmlControls.HtmlForm form1;
 
         /// <summary>
+<<<<<<< HEAD
         /// Control lblnumero.
+=======
+        /// Control dgvHabitaciones.
+>>>>>>> 50847b7e3e9aee503ab8a9ccb61b036a0631470f
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
+<<<<<<< HEAD
         protected global::System.Web.UI.WebControls.Label lblnumero;
 
         /// <summary>
@@ -94,5 +99,8 @@ namespace CapaPresentacion
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
         protected global::System.Web.UI.WebControls.GridView GridView1;
+=======
+        protected global::System.Web.UI.WebControls.GridView dgvHabitaciones;
+>>>>>>> 50847b7e3e9aee503ab8a9ccb61b036a0631470f
     }
 }

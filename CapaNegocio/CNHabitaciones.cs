@@ -8,6 +8,7 @@ using System.Threading.Tasks;
 
 namespace CapaNegocio
 {
+<<<<<<< HEAD
     public class CNHabitaciones
     {
         CDHabitaciones _habitaciones = new CDHabitaciones();
@@ -32,3 +33,15 @@ namespace CapaNegocio
 
 }
 
+=======
+    
+    public class CNHabitaciones
+    {
+        CDHabitaciones _habitaciones = new CDHabitaciones();
+        public DataTable ObtenerhabitacionesN()
+        {
+            return _habitaciones.ObtenerHabitaciones();
+        }
+    }
+}
+>>>>>>> 50847b7e3e9aee503ab8a9ccb61b036a0631470f

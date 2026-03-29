@@ -18,6 +18,7 @@ namespace CapaPresentacion
                 CargarGrid();
             }
         }
+<<<<<<< HEAD
         protected void CargarGrid() 
         {
             GridView1.DataSource = _habitaciones.ObtenerHabitacionesN();
@@ -89,3 +90,12 @@ namespace CapaPresentacion
     }
 }
     
+=======
+        protected void CargarGrid()
+        {
+            dgvHabitaciones.DataSource = _habitaciones.ObtenerhabitacionesN();
+            dgvHabitaciones.DataBind();
+        }
+    }
+}
+>>>>>>> 50847b7e3e9aee503ab8a9ccb61b036a0631470f

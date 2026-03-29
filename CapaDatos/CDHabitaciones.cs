@@ -12,17 +12,28 @@ namespace CapaDatos
     {
         public DataTable ObtenerHabitaciones()
         {
+<<<<<<< HEAD
             DataTable dt = new DataTable();
             using (SqlConnection cn = Conexion.obtenerConexion())
             {
                 cn.Open();
                 using (SqlCommand cmd = new SqlCommand("Select * from habitaciones", cn))
+=======
+
+            DataTable dt = new DataTable();
+            using(SqlConnection con = Conexion.obtenerConexion())
+            {
+                con.Open();
+                using( SqlCommand cmd = new SqlCommand("Select * from habitaciones",
+                    con))
+>>>>>>> 50847b7e3e9aee503ab8a9ccb61b036a0631470f
                 {
                     using (SqlDataAdapter da = new SqlDataAdapter(cmd))
                     {
                         da.Fill(dt);
                     }
                 }
+<<<<<<< HEAD
             }
             return dt;
         }
@@ -83,3 +94,11 @@ namespace CapaDatos
         }
     }
 }
+=======
+                con.Close();
+            }
+                return dt;
+        }
+    }
+}
+>>>>>>> 50847b7e3e9aee503ab8a9ccb61b036a0631470f
